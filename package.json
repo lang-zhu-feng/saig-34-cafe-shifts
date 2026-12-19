@@ -1,0 +1,17 @@
+{
+  "name": "cloud-coffee-roster",
+  "version": "3.0.0",
+  "private": true,
+  "description": "云上咖啡远程值班室",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.cjs --open",
+    "test": "node acceptance.cjs",
+    "record": "node record.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

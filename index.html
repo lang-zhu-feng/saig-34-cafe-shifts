@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云上咖啡 · 远程值班室</title><link rel="stylesheet" href="/style.css">
+<header><div><b>云上咖啡</b><small class="eyebrow">CLOUD COFFEE</small></div>
+<nav id="nav" aria-label="工作台"><button id="inbox" class="soft" hidden>消息</button><button id="font" class="soft" aria-pressed="false">大字模式</button><button id="logout" class="soft" hidden>退出</button></nav></header>
+<div id="sync" hidden><span id="syncNote" role="status"></span> <button id="reload">刷新数据</button></div>
+<div role="alert" id="msg"></div>
+<main id="main" tabindex="-1"><p>正在打开工作区…</p></main>
+<dialog id="entry" aria-labelledby="accessTitle"><div id="access"></div><button class="soft" data-close>关闭</button></dialog>
+<dialog id="mailbox" aria-labelledby="mailTitle"><div class="row between"><h2 id="mailTitle">业务消息</h2><button id="mark">全部已读</button><button class="soft" data-close>关闭</button></div>
+<small>显示最近 30 条 · 北京时间</small><div id="mail"></div></dialog>
+<footer>云上咖啡　·　仅限虚拟员工编号　·　工时核算不触发支付</footer>
+<script src="/base.js"></script><script src="/validation.js"></script><script src="/signin.js"></script><script src="/app.js"></script></html>
